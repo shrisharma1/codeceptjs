@@ -1,0 +1,2 @@
+# codeceptjs
+Creating automation project
